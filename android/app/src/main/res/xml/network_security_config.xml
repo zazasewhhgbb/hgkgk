@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!--
+      This app is designed for a self-hosted backend you run yourself (spec
+      section 30 — configurable backend URL, no hard-coded production
+      server). Cleartext (http://) is allowed everywhere so it works
+      out-of-the-box against a local dev server or a LAN IP on a real
+      phone, matching android:usesCleartextTraffic="true" in the manifest.
+
+      If you deploy the backend behind a real domain with HTTPS (see
+      backend README "GPU cloud deployment"), the app will use TLS for
+      that connection automatically — this setting only matters for plain
+      http:// URLs, and never weakens an https:// connection.
+    -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
